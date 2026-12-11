@@ -84,7 +84,6 @@ const CollectionSpread = ({
 						'px-[var(--scroll-padding)]',
 						'overflow-x-auto overscroll-x-contain scroll-smooth',
 						'snap-x snap-mandatory',
-
 						'[&::-webkit-scrollbar]:hidden',
 						'[scrollbar-width:none]',
 					])}

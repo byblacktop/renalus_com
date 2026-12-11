@@ -47,7 +47,7 @@ const HeroLead = ({
 			}}
 			{...contentProps}
 		>
-			<article className='max-w-(--breakpoint-5xl) mx-auto px-fluid __sm'>
+			<article className='max-w-(--breakpoint-5xl) mx-auto px-fluid-x __sm'>
 				<AspectImage
 					img={img}
 					className={{

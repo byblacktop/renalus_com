@@ -30,7 +30,7 @@ const HeroHighlight = ({
 			}}
 			{...contentProps}
 		>
-			<article className='mx-auto px-fluid __sm'>
+			<article className='mx-auto px-fluid-x __sm'>
 				<AspectImage
 					img={img}
 					h={8}
