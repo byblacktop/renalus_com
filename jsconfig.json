@@ -7,7 +7,6 @@
 	],
 	"exclude": ["node_modules"],
 	"compilerOptions": {
-		"baseUrl": ".",
 		"target": "esnext",
 		"lib": ["dom", "dom.iterable", "esnext"],
 		"skipLibCheck": true,
@@ -16,20 +15,20 @@
 		"noEmit": true,
 		"esModuleInterop": true,
 		"module": "esnext",
-		"moduleResolution": "node",
+		"moduleResolution": "bundler",
 		"resolveJsonModule": true,
 		"isolatedModules": true,
 		"jsx": "preserve",
 		"paths": {
 			"@/*": ["./*"],
-			"@/components/*": ["components/*", "app/_components/*"],
-			"@/location/*": ["app/(pages)/location/_components/*"],
-			"@/article/*": ["app/(pages)/article/_components/*"],
-			"@/team/*": ["app/(pages)/team/_components/*"],
-			"@/helpers/*": ["lib/helpers/*"],
-			"@/actions/*": ["app/_actions/*"],
-			"@/img/*": ["public/img/*"],
-			"@/icons/*": ["public/icons/*"]
+			"@/components/*": ["./components/*", "./app/_components/*"],
+			"@/location/*": ["./app/(pages)/location/_components/*"],
+			"@/article/*": ["./app/(pages)/article/_components/*"],
+			"@/team/*": ["./app/(pages)/team/_components/*"],
+			"@/helpers/*": ["./lib/helpers/*"],
+			"@/actions/*": ["./app/_actions/*"],
+			"@/img/*": ["./public/img/*"],
+			"@/icons/*": ["./public/icons/*"]
 		}
 	}
 }
