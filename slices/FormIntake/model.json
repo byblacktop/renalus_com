@@ -1,88 +1,85 @@
 {
-  "id": "form_intake",
-  "type": "SharedSlice",
-  "name": "FormIntake",
   "description": "FormIntake",
+  "id": "form_intake",
+  "name": "FormIntake",
+  "type": "SharedSlice",
   "variations": [
     {
-      "id": "default",
-      "name": "Default",
-      "docURL": "...",
-      "version": "initial",
       "description": "Default",
-      "imageUrl": "",
+      "docURL": "...",
+      "id": "default",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Default",
       "primary": {
         "title": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Title",
             "placeholder": "",
-            "allowTargetBlank": true,
             "single": "heading2,heading3,heading4"
-          }
+          },
+          "type": "StructuredText"
         },
         "subtitle": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Subtitle",
             "placeholder": "",
-            "allowTargetBlank": true,
             "single": "heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "body": {
-          "type": "StructuredText",
           "config": {
-            "label": "Body",
-            "placeholder": "",
             "allowTargetBlank": true,
-            "multi": "paragraph,heading5,heading6,strong,em,hyperlink"
-          }
+            "label": "Body",
+            "multi": "paragraph,heading5,heading6,strong,em,hyperlink",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
         },
         "items": {
-          "type": "Group",
           "config": {
-            "label": "Info",
-            "repeat": true,
             "fields": {
               "title": {
-                "type": "Text",
                 "config": {
                   "label": "Link Label",
                   "placeholder": ""
-                }
+                },
+                "type": "Text"
               },
               "links": {
-                "type": "Link",
                 "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
                   "label": "Link",
                   "placeholder": "",
-                  "allowTargetBlank": true,
-                  "select": null,
-                  "allowText": true,
-                  "repeat": true
-                }
+                  "repeat": true,
+                  "select": null
+                },
+                "type": "Link"
               }
-            }
-          }
+            },
+            "label": "Info",
+            "repeat": true
+          },
+          "type": "Group"
         },
         "fields": {
-          "type": "Group",
           "config": {
-            "label": "Fields",
-            "repeat": true,
             "fields": {
               "type": {
                 "config": {
+                  "default_value": "text",
                   "label": "Type",
-                  "placeholder": "",
                   "options": [
                     "text",
                     "textarea",
                     "select",
                     "checkbox"
                   ],
-                  "default_value": "text"
+                  "placeholder": ""
                 },
                 "type": "Select"
               },
@@ -94,11 +91,11 @@
                 "type": "Text"
               },
               "placeholder": {
-                "type": "Text",
                 "config": {
                   "label": "Placeholder",
                   "placeholder": ""
-                }
+                },
+                "type": "Text"
               },
               "options": {
                 "config": {
@@ -109,25 +106,153 @@
               },
               "required": {
                 "config": {
+                  "default_value": false,
                   "label": "Required",
                   "placeholder_false": "false",
-                  "placeholder_true": "true",
-                  "default_value": false
+                  "placeholder_true": "true"
                 },
                 "type": "Boolean"
               },
               "uid": {
-                "type": "Text",
                 "config": {
                   "label": "Unique ID (Optional)",
                   "placeholder": ""
-                }
+                },
+                "type": "Text"
               }
-            }
-          }
+            },
+            "label": "Fields",
+            "repeat": true
+          },
+          "type": "Group"
         }
       },
-      "items": {}
+      "version": "initial"
+    },
+    {
+      "description": "Default",
+      "docURL": "...",
+      "id": "intake",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Intake",
+      "primary": {
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading2,heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "subtitle": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Subtitle",
+            "placeholder": "",
+            "single": "heading5,heading6"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Body",
+            "multi": "paragraph,heading5,heading6,strong,em,hyperlink",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "items": {
+          "config": {
+            "fields": {
+              "title": {
+                "config": {
+                  "label": "Link Label",
+                  "placeholder": ""
+                },
+                "type": "Text"
+              },
+              "links": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
+                  "label": "Link",
+                  "placeholder": "",
+                  "repeat": true,
+                  "select": null
+                },
+                "type": "Link"
+              }
+            },
+            "label": "Info",
+            "repeat": true
+          },
+          "type": "Group"
+        },
+        "fields": {
+          "config": {
+            "fields": {
+              "type": {
+                "config": {
+                  "default_value": "text",
+                  "label": "Type",
+                  "options": [
+                    "text",
+                    "textarea",
+                    "select",
+                    "checkbox"
+                  ],
+                  "placeholder": ""
+                },
+                "type": "Select"
+              },
+              "label": {
+                "config": {
+                  "label": "Label",
+                  "placeholder": "Field label"
+                },
+                "type": "Text"
+              },
+              "placeholder": {
+                "config": {
+                  "label": "Placeholder",
+                  "placeholder": ""
+                },
+                "type": "Text"
+              },
+              "options": {
+                "config": {
+                  "label": "Options — Manual",
+                  "placeholder": "Select Dropdown Field Options"
+                },
+                "type": "Text"
+              },
+              "required": {
+                "config": {
+                  "default_value": false,
+                  "label": "Required",
+                  "placeholder_false": "false",
+                  "placeholder_true": "true"
+                },
+                "type": "Boolean"
+              },
+              "uid": {
+                "config": {
+                  "label": "Unique ID (Optional)",
+                  "placeholder": ""
+                },
+                "type": "Text"
+              }
+            },
+            "label": "Fields",
+            "repeat": true
+          },
+          "type": "Group"
+        }
+      },
+      "version": "initial"
     }
   ]
 }

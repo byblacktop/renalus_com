@@ -1,259 +1,259 @@
 {
-	"id": "call_to_action",
-	"type": "SharedSlice",
-	"name": "CallToAction",
-	"description": "CallToAction",
-	"variations": [
-		{
-			"id": "default",
-			"name": "Cards",
-			"docURL": "...",
-			"version": "initial",
-			"description": "Default",
-			"primary": {
-				"img": {
-					"type": "Image",
-					"config": {
-						"label": "Image",
-						"constraint": {
-							"width": 1920,
-							"height": null
-						},
-						"thumbnails": [
-							{
-								"name": "blur",
-								"width": 16,
-								"height": 16
-							}
-						]
-					}
-				},
-				"subtitle": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Label",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading5,heading6"
-					}
-				},
-				"title": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Title",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading2,heading3,heading4"
-					}
-				},
-				"body": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Body",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"multi": "paragraph,heading5,heading6,strong,em,hyperlink"
-					}
-				},
-				"items": {
-					"type": "Group",
-					"config": {
-						"label": "Links",
-						"repeat": true,
-						"fields": {
-							"subtitle": {
-								"type": "StructuredText",
-								"config": {
-									"label": "Label",
-									"placeholder": "",
-									"allowTargetBlank": false,
-									"single": "heading6"
-								}
-							},
-							"title": {
-								"type": "StructuredText",
-								"config": {
-									"label": "Title",
-									"placeholder": "",
-									"allowTargetBlank": true,
-									"multi": "heading4"
-								}
-							},
-							"link": {
-								"type": "Link",
-								"config": {
-									"label": "Link",
-									"placeholder": "",
-									"select": null,
-									"allowTargetBlank": true,
-									"allowText": true,
-									"repeat": false
-								}
-							},
-							"color": {
-								"type": "Select",
-								"config": {
-									"label": "Color",
-									"placeholder": "Card Color",
-									"options": [
-										"Indigo",
-										"Blue",
-										"Green",
-										"Red",
-										"White",
-										"Slate 50",
-										"Slate 100",
-										"Slate 200",
-										"Zinc 50",
-										"Zinc 100",
-										"Zinc 200"
-									],
-									"default_value": "Indigo"
-								}
-							}
-						}
-					}
-				}
-			},
-			"imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
-			"items": {}
-		},
-		{
-			"id": "split",
-			"name": "Split",
-			"docURL": "...",
-			"version": "initial",
-			"description": "Split",
-			"primary": {
-				"subtitle": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Label",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading5,heading6"
-					}
-				},
-				"title": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Title",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading2,heading3,heading4"
-					}
-				},
-				"body": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Body",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"multi": "paragraph,heading5,heading6,strong,em,hyperlink"
-					}
-				},
-				"items": {
-					"type": "Group",
-					"config": {
-						"label": "Links",
-						"repeat": true,
-						"fields": {
-							"img": {
-								"config": {
-									"label": "Image",
-									"constraint": {
-										"width": 655,
-										"height": null
-									},
-									"thumbnails": [
-										{
-											"name": "md",
-											"width": 492,
-											"height": null
-										},
-										{
-											"name": "sm",
-											"width": 328,
-											"height": null
-										},
-										{
-											"name": "blur",
-											"width": 16,
-											"height": 16
-										}
-									]
-								},
-								"type": "Image"
-							},
-							"subtitle": {
-								"type": "StructuredText",
-								"config": {
-									"label": "Label",
-									"placeholder": "",
-									"allowTargetBlank": false,
-									"single": "heading6"
-								}
-							},
-							"title": {
-								"type": "StructuredText",
-								"config": {
-									"label": "Title",
-									"placeholder": "",
-									"allowTargetBlank": true,
-									"single": "heading4"
-								}
-							},
-							"body": {
-								"type": "StructuredText",
-								"config": {
-									"label": "Body",
-									"placeholder": "",
-									"allowTargetBlank": true,
-									"multi": "paragraph,heading5,heading6,strong,em"
-								}
-							},
-							"link": {
-								"type": "Link",
-								"config": {
-									"label": "Link",
-									"placeholder": "",
-									"select": null,
-									"allowTargetBlank": true,
-									"allowText": true
-								}
-							},
-							"color": {
-								"type": "Select",
-								"config": {
-									"label": "Color",
-									"placeholder": "Background Color",
-									"options": [
-										"None",
-										"Indigo 50",
-										"Indigo 100",
-										"Indigo 200",
-										"Indigo 700",
-										"Indigo 800",
-										"Indigo 900",
-										"Slate 50",
-										"Slate 100",
-										"Slate 200",
-										"Zinc 100",
-										"Zinc 200",
-										"Blue",
-										"Green",
-										"Red",
-										"White"
-									],
-									"default_value": "Indigo 800"
-								}
-							}
-						}
-					}
-				}
-			},
-			"imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
-			"items": {}
-		}
-	]
+  "description": "CallToAction",
+  "id": "call_to_action",
+  "name": "CallToAction",
+  "type": "SharedSlice",
+  "variations": [
+    {
+      "description": "Default",
+      "docURL": "...",
+      "id": "default",
+      "imageUrl": "https://images.prismic.io/renalus/shared-slices/call_to_action/default/d9af496f2ad528e9f453c5c633b83a7e80b48466.png?auto=compress%2Cformat",
+      "items": {},
+      "name": "Cards",
+      "primary": {
+        "img": {
+          "config": {
+            "constraint": {
+              "height": null,
+              "width": 1920
+            },
+            "label": "Image",
+            "thumbnails": [
+              {
+                "height": 16,
+                "name": "blur",
+                "width": 16
+              }
+            ]
+          },
+          "type": "Image"
+        },
+        "subtitle": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Label",
+            "placeholder": "",
+            "single": "heading5,heading6"
+          },
+          "type": "StructuredText"
+        },
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading2,heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Body",
+            "multi": "paragraph,heading5,heading6,strong,em,hyperlink",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "items": {
+          "config": {
+            "fields": {
+              "subtitle": {
+                "config": {
+                  "allowTargetBlank": false,
+                  "label": "Label",
+                  "placeholder": "",
+                  "single": "heading6"
+                },
+                "type": "StructuredText"
+              },
+              "title": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "label": "Title",
+                  "multi": "heading4",
+                  "placeholder": ""
+                },
+                "type": "StructuredText"
+              },
+              "link": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
+                  "label": "Link",
+                  "placeholder": "",
+                  "repeat": false,
+                  "select": null
+                },
+                "type": "Link"
+              },
+              "color": {
+                "config": {
+                  "default_value": "Indigo",
+                  "label": "Color",
+                  "options": [
+                    "Indigo",
+                    "Blue",
+                    "Green",
+                    "Red",
+                    "White",
+                    "Slate 50",
+                    "Slate 100",
+                    "Slate 200",
+                    "Zinc 50",
+                    "Zinc 100",
+                    "Zinc 200"
+                  ],
+                  "placeholder": "Card Color"
+                },
+                "type": "Select"
+              }
+            },
+            "label": "Links",
+            "repeat": true
+          },
+          "type": "Group"
+        }
+      },
+      "version": "initial"
+    },
+    {
+      "description": "Split",
+      "docURL": "...",
+      "id": "split",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Split",
+      "primary": {
+        "subtitle": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Label",
+            "placeholder": "",
+            "single": "heading5,heading6"
+          },
+          "type": "StructuredText"
+        },
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading2,heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Body",
+            "multi": "paragraph,heading5,heading6,strong,em,hyperlink",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "items": {
+          "config": {
+            "fields": {
+              "img": {
+                "config": {
+                  "constraint": {
+                    "height": null,
+                    "width": 655
+                  },
+                  "label": "Image",
+                  "thumbnails": [
+                    {
+                      "height": null,
+                      "name": "md",
+                      "width": 492
+                    },
+                    {
+                      "height": null,
+                      "name": "sm",
+                      "width": 328
+                    },
+                    {
+                      "height": 16,
+                      "name": "blur",
+                      "width": 16
+                    }
+                  ]
+                },
+                "type": "Image"
+              },
+              "subtitle": {
+                "config": {
+                  "allowTargetBlank": false,
+                  "label": "Label",
+                  "placeholder": "",
+                  "single": "heading6"
+                },
+                "type": "StructuredText"
+              },
+              "title": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "label": "Title",
+                  "placeholder": "",
+                  "single": "heading4"
+                },
+                "type": "StructuredText"
+              },
+              "body": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "label": "Body",
+                  "multi": "paragraph,heading5,heading6,strong,em",
+                  "placeholder": ""
+                },
+                "type": "StructuredText"
+              },
+              "link": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
+                  "label": "Link",
+                  "placeholder": "",
+                  "select": null
+                },
+                "type": "Link"
+              },
+              "color": {
+                "config": {
+                  "default_value": "Indigo 800",
+                  "label": "Color",
+                  "options": [
+                    "None",
+                    "Indigo 50",
+                    "Indigo 100",
+                    "Indigo 200",
+                    "Indigo 700",
+                    "Indigo 800",
+                    "Indigo 900",
+                    "Slate 50",
+                    "Slate 100",
+                    "Slate 200",
+                    "Zinc 100",
+                    "Zinc 200",
+                    "Blue",
+                    "Green",
+                    "Red",
+                    "White"
+                  ],
+                  "placeholder": "Background Color"
+                },
+                "type": "Select"
+              }
+            },
+            "label": "Links",
+            "repeat": true
+          },
+          "type": "Group"
+        }
+      },
+      "version": "initial"
+    }
+  ]
 }

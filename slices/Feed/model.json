@@ -1,388 +1,424 @@
 {
-	"id": "feed",
-	"type": "SharedSlice",
-	"name": "Feed",
-	"description": "Feed",
-	"variations": [
-		{
-			"id": "default",
-			"name": "Feed Grid",
-			"docURL": "...",
-			"version": "initial",
-			"description": "Default",
-			"imageUrl": "",
-			"primary": {
-				"subtitle": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Label",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading5,heading6"
-					}
-				},
-				"title": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Title",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading2,heading3,heading4"
-					}
-				},
-				"body": {
-					"config": {
-						"label": "Content Body",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item"
-					},
-					"type": "StructuredText"
-				},
-				"links": {
-					"type": "Link",
-					"config": {
-						"label": "Link",
-						"placeholder": "",
-						"select": null,
-						"allowTargetBlank": true,
-						"allowText": true,
-						"repeat": false,
-						"variants": ["Default", "Call to Action"]
-					}
-				},
-				"color": {
-					"type": "Select",
-					"config": {
-						"label": "Background Color",
-						"placeholder": "",
-						"options": [
-							"None",
-							"Indigo 50",
-							"Indigo 100",
-							"Indigo 200",
-							"Indigo 700",
-							"Indigo 800",
-							"Indigo 900",
-							"Slate 50",
-							"Slate 100",
-							"Slate 200",
-							"Zinc 100",
-							"Zinc 200",
-							"Blue",
-							"Green",
-							"Red",
-							"White"
-						]
-					}
-				},
-				"cols": {
-					"type": "Select",
-					"config": {
-						"label": "Columns",
-						"placeholder": "",
-						"options": ["1", "2", "3", "4", "5", "6"]
-					}
-				},
-				"feed": {
-					"type": "Group",
-					"config": {
-						"label": "Dynamic Feed Data",
-						"repeat": false,
-						"fields": {
-							"type": {
-								"type": "Select",
-								"config": {
-									"label": "Type",
-									"placeholder": "",
-									"options": ["Posts", "Team", "Locations"],
-									"default_value": "Posts"
-								}
-							},
-							"tags": {
-								"type": "Text",
-								"config": {
-									"label": "Tags",
-									"placeholder": "(Optional) Filter results by tag"
-								}
-							}
-						}
-					}
-				}
-			},
-			"items": {}
-		},
-		{
-			"id": "list",
-			"name": "Info List",
-			"docURL": "...",
-			"version": "initial",
-			"description": "Default",
-			"imageUrl": "",
-			"primary": {
-				"img": {
-					"type": "Image",
-					"config": {
-						"label": "Image",
-						"constraint": {},
-						"thumbnails": []
-					}
-				},
-				"subtitle": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Label",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading5,heading6"
-					}
-				},
-				"title": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Title",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading2,heading3,heading4"
-					}
-				},
-				"body": {
-					"config": {
-						"label": "Content Body",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item"
-					},
-					"type": "StructuredText"
-				},
-				"links": {
-					"type": "Link",
-					"config": {
-						"label": "Link",
-						"placeholder": "Call to Action",
-						"select": null,
-						"allowTargetBlank": true,
-						"allowText": true,
-						"repeat": false,
-						"variants": ["Default", "Call To Action"]
-					}
-				},
-				"color": {
-					"type": "Select",
-					"config": {
-						"label": "Background Color",
-						"placeholder": "",
-						"options": [
-							"None",
-							"Indigo 50",
-							"Indigo 100",
-							"Indigo 200",
-							"Indigo 700",
-							"Indigo 800",
-							"Indigo 900",
-							"Slate 50",
-							"Slate 100",
-							"Slate 200",
-							"Zinc 100",
-							"Zinc 200",
-							"Blue",
-							"Green",
-							"Red",
-							"White"
-						]
-					}
-				},
-				"feed": {
-					"type": "Group",
-					"config": {
-						"label": "Dynamic Feed Data",
-						"repeat": false,
-						"fields": {
-							"type": {
-								"type": "Select",
-								"config": {
-									"label": "Type",
-									"placeholder": "",
-									"options": ["Posts", "Team", "Locations"],
-									"default_value": "Posts"
-								}
-							},
-							"tags": {
-								"type": "Text",
-								"config": {
-									"label": "Tags",
-									"placeholder": "(Optional) Filter results by tag"
-								}
-							}
-						}
-					}
-				}
-			},
-			"items": {}
-		},
-		{
-			"id": "featured",
-			"name": "Featured Posts",
-			"docURL": "...",
-			"version": "initial",
-			"description": "Default",
-			"imageUrl": "",
-			"primary": {
-				"subtitle": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Label",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading5,heading6"
-					}
-				},
-				"title": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Title",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading2,heading3,heading4"
-					}
-				},
-				"body": {
-					"config": {
-						"label": "Content Body",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item"
-					},
-					"type": "StructuredText"
-				},
-				"color": {
-					"type": "Select",
-					"config": {
-						"label": "Background Color",
-						"placeholder": "",
-						"options": [
-							"None",
-							"Indigo 50",
-							"Indigo 100",
-							"Indigo 200",
-							"Indigo 700",
-							"Indigo 800",
-							"Indigo 900",
-							"Slate 50",
-							"Slate 100",
-							"Slate 200",
-							"Zinc 100",
-							"Zinc 200",
-							"Blue",
-							"Green",
-							"Red",
-							"White"
-						]
-					}
-				},
-				"links": {
-					"type": "Link",
-					"config": {
-						"label": "Link",
-						"placeholder": "Link to related page or resource",
-						"select": null,
-						"allowTargetBlank": true,
-						"allowText": true,
-						"repeat": false,
-						"variants": ["Default", "Call to Action"]
-					}
-				},
-				"items": {
-					"type": "Group",
-					"config": {
-						"label": "Dynamic Feed Data",
-						"repeat": true,
-						"fields": {
-							"item": {
-								"type": "Link",
-								"config": {
-									"label": "Item",
-									"select": "document",
-									"repeat": false,
-									"customtypes": ["location", "post"]
-								}
-							}
-						}
-					}
-				}
-			},
-			"items": {}
-		},
-		{
-			"id": "team",
-			"name": "Team",
-			"docURL": "...",
-			"version": "initial",
-			"description": "Default",
-			"imageUrl": "",
-			"primary": {
-				"title": {
-					"type": "StructuredText",
-					"config": {
-						"label": "Title",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"single": "heading3,heading4"
-					}
-				},
-				"body": {
-					"config": {
-						"label": "Content Body",
-						"placeholder": "",
-						"allowTargetBlank": true,
-						"multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item"
-					},
-					"type": "StructuredText"
-				},
-				"color": {
-					"type": "Select",
-					"config": {
-						"label": "Background Color",
-						"placeholder": "",
-						"options": [
-							"None",
-							"Indigo 50",
-							"Indigo 100",
-							"Indigo 200",
-							"Indigo 700",
-							"Indigo 800",
-							"Indigo 900",
-							"Slate 50",
-							"Slate 100",
-							"Slate 200",
-							"Zinc 100",
-							"Zinc 200",
-							"Blue",
-							"Green",
-							"Red",
-							"White"
-						]
-					}
-				},
-				"team": {
-					"type": "Select",
-					"config": {
-						"label": "Team Group",
-						"placeholder": "",
-						"options": ["Doctor", "Provider", "Staff"],
-						"default_value": "Doctor"
-					}
-				},
-				"cols": {
-					"type": "Select",
-					"config": {
-						"label": "Columns",
-						"placeholder": "",
-						"options": ["1", "2", "3", "4"]
-					}
-				}
-			},
-			"items": {}
-		}
-	]
+  "description": "Feed",
+  "id": "feed",
+  "name": "Feed",
+  "type": "SharedSlice",
+  "variations": [
+    {
+      "description": "Default",
+      "docURL": "...",
+      "id": "default",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Feed Grid",
+      "primary": {
+        "subtitle": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Label",
+            "placeholder": "",
+            "single": "heading5,heading6"
+          },
+          "type": "StructuredText"
+        },
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading2,heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Content Body",
+            "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "links": {
+          "config": {
+            "allowTargetBlank": true,
+            "allowText": true,
+            "label": "Link",
+            "placeholder": "",
+            "repeat": false,
+            "select": null,
+            "variants": [
+              "Default",
+              "Call to Action"
+            ]
+          },
+          "type": "Link"
+        },
+        "color": {
+          "config": {
+            "label": "Background Color",
+            "options": [
+              "None",
+              "Indigo 50",
+              "Indigo 100",
+              "Indigo 200",
+              "Indigo 700",
+              "Indigo 800",
+              "Indigo 900",
+              "Slate 50",
+              "Slate 100",
+              "Slate 200",
+              "Zinc 100",
+              "Zinc 200",
+              "Blue",
+              "Green",
+              "Red",
+              "White"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        },
+        "cols": {
+          "config": {
+            "label": "Columns",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        },
+        "feed": {
+          "config": {
+            "fields": {
+              "type": {
+                "config": {
+                  "default_value": "Posts",
+                  "label": "Type",
+                  "options": [
+                    "Posts",
+                    "Team",
+                    "Locations"
+                  ],
+                  "placeholder": ""
+                },
+                "type": "Select"
+              },
+              "tags": {
+                "config": {
+                  "label": "Tags",
+                  "placeholder": "(Optional) Filter results by tag"
+                },
+                "type": "Text"
+              }
+            },
+            "label": "Dynamic Feed Data",
+            "repeat": false
+          },
+          "type": "Group"
+        }
+      },
+      "version": "initial"
+    },
+    {
+      "description": "Default",
+      "docURL": "...",
+      "id": "list",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Info List",
+      "primary": {
+        "img": {
+          "config": {
+            "constraint": {},
+            "label": "Image",
+            "thumbnails": []
+          },
+          "type": "Image"
+        },
+        "subtitle": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Label",
+            "placeholder": "",
+            "single": "heading5,heading6"
+          },
+          "type": "StructuredText"
+        },
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading2,heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Content Body",
+            "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "links": {
+          "config": {
+            "allowTargetBlank": true,
+            "allowText": true,
+            "label": "Link",
+            "placeholder": "Call to Action",
+            "repeat": false,
+            "select": null,
+            "variants": [
+              "Default",
+              "Call To Action"
+            ]
+          },
+          "type": "Link"
+        },
+        "color": {
+          "config": {
+            "label": "Background Color",
+            "options": [
+              "None",
+              "Indigo 50",
+              "Indigo 100",
+              "Indigo 200",
+              "Indigo 700",
+              "Indigo 800",
+              "Indigo 900",
+              "Slate 50",
+              "Slate 100",
+              "Slate 200",
+              "Zinc 100",
+              "Zinc 200",
+              "Blue",
+              "Green",
+              "Red",
+              "White"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        },
+        "feed": {
+          "config": {
+            "fields": {
+              "type": {
+                "config": {
+                  "default_value": "Posts",
+                  "label": "Type",
+                  "options": [
+                    "Posts",
+                    "Team",
+                    "Locations"
+                  ],
+                  "placeholder": ""
+                },
+                "type": "Select"
+              },
+              "tags": {
+                "config": {
+                  "label": "Tags",
+                  "placeholder": "(Optional) Filter results by tag"
+                },
+                "type": "Text"
+              }
+            },
+            "label": "Dynamic Feed Data",
+            "repeat": false
+          },
+          "type": "Group"
+        }
+      },
+      "version": "initial"
+    },
+    {
+      "description": "Default",
+      "docURL": "...",
+      "id": "featured",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Featured Posts",
+      "primary": {
+        "subtitle": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Label",
+            "placeholder": "",
+            "single": "heading5,heading6"
+          },
+          "type": "StructuredText"
+        },
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading2,heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Content Body",
+            "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "color": {
+          "config": {
+            "label": "Background Color",
+            "options": [
+              "None",
+              "Indigo 50",
+              "Indigo 100",
+              "Indigo 200",
+              "Indigo 700",
+              "Indigo 800",
+              "Indigo 900",
+              "Slate 50",
+              "Slate 100",
+              "Slate 200",
+              "Zinc 100",
+              "Zinc 200",
+              "Blue",
+              "Green",
+              "Red",
+              "White"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        },
+        "links": {
+          "config": {
+            "allowTargetBlank": true,
+            "allowText": true,
+            "label": "Link",
+            "placeholder": "Link to related page or resource",
+            "repeat": false,
+            "select": null,
+            "variants": [
+              "Default",
+              "Call to Action"
+            ]
+          },
+          "type": "Link"
+        },
+        "items": {
+          "config": {
+            "fields": {
+              "item": {
+                "config": {
+                  "customtypes": [
+                    "location",
+                    "post"
+                  ],
+                  "label": "Item",
+                  "repeat": false,
+                  "select": "document"
+                },
+                "type": "Link"
+              }
+            },
+            "label": "Dynamic Feed Data",
+            "repeat": true
+          },
+          "type": "Group"
+        }
+      },
+      "version": "initial"
+    },
+    {
+      "description": "Default",
+      "docURL": "...",
+      "id": "team",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Team",
+      "primary": {
+        "title": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Title",
+            "placeholder": "",
+            "single": "heading3,heading4"
+          },
+          "type": "StructuredText"
+        },
+        "body": {
+          "config": {
+            "allowTargetBlank": true,
+            "label": "Content Body",
+            "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item",
+            "placeholder": ""
+          },
+          "type": "StructuredText"
+        },
+        "color": {
+          "config": {
+            "label": "Background Color",
+            "options": [
+              "None",
+              "Indigo 50",
+              "Indigo 100",
+              "Indigo 200",
+              "Indigo 700",
+              "Indigo 800",
+              "Indigo 900",
+              "Slate 50",
+              "Slate 100",
+              "Slate 200",
+              "Zinc 100",
+              "Zinc 200",
+              "Blue",
+              "Green",
+              "Red",
+              "White"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        },
+        "team": {
+          "config": {
+            "default_value": "Doctor",
+            "label": "Team Group",
+            "options": [
+              "Doctor",
+              "Provider",
+              "Staff"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        },
+        "cols": {
+          "config": {
+            "label": "Columns",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "placeholder": ""
+          },
+          "type": "Select"
+        }
+      },
+      "version": "initial"
+    }
+  ]
 }
