@@ -1,10 +1,10 @@
-import { Contact } from '@/components/CallToAction'
-import { LocationsMap } from '@/components/Map'
+import { Contact, Intake } from '@/components/CallToAction'
+import { Shell } from '@/components/Compose'
 import { getSliceData, resolveProps } from '@/lib/utils'
 
 const layouts = {
 	default: Contact,
-	locationsMap: LocationsMap,
+	intake: Intake,
 }
 
 const resolver = {
@@ -16,11 +16,19 @@ const FormIntake = ({
 	context,
 }) => {
 	return (
-		<Contact
-			{...getSliceData(slice_type, variation, primary.color)}
+		<Shell
+			as={layouts[variation] ?? layouts.default}
+			isSection={!layouts[variation] || variation === 'default'}
+			className={{ subtitle: '__label __brief __xs' }}
+			{...getSliceData(slice_type, variation)}
 			{...resolveProps(primary, resolver)}
 			{...context}
 		/>
+		// <Contact
+		// 	{...getSliceData(slice_type, variation, primary.color)}
+		// 	{...resolveProps(primary, resolver)}
+		// 	{...context}
+		// />
 	)
 }
 

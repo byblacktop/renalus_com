@@ -11,6 +11,7 @@ import { repositoryName } from '@/prismicio'
 // const GOOGLE_TAG_MANAGER_ID = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID
 
 const TagManager = () => {
+	const isProduction = process.env.NODE_ENV === 'production'
 	const isStaging = ['staging', 'development'].includes(
 		process.env.NODE_ENV,
 	)
@@ -23,7 +24,7 @@ const TagManager = () => {
 			{/* TODO: Implement */}
 			{/* <GoogleTagManager gtmId={GOOGLE_TAG_MANAGER_ID} /> */}
 			{/* Vercel — Analytics & Toolbar */}
-			<Analytics />
+			{isProduction && <Analytics />}
 			{isStaging && <VercelToolbar />}
 		</>
 	)
