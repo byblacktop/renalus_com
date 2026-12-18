@@ -1,0 +1,24 @@
+{
+  "repositoryName": "renalus",
+  "libraries": [
+    "./slices"
+  ],
+  "routes": [
+    {
+      "type": "location",
+      "path": "/location/:uid"
+    },
+    {
+      "type": "page",
+      "path": "/:uid"
+    },
+    {
+      "type": "post",
+      "path": "/post/:uid"
+    },
+    {
+      "type": "team",
+      "path": "/team/:uid"
+    }
+  ]
+}

@@ -1,60 +1,60 @@
 {
-  "id": "interactive",
-  "type": "SharedSlice",
-  "name": "Interactive",
   "description": "Interactive",
+  "id": "interactive",
+  "name": "Interactive",
+  "type": "SharedSlice",
   "variations": [
     {
+      "description": "Default",
+      "docURL": "...",
       "id": "default",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
       "name": "Spread",
-      "docURL": "...",
-      "version": "initial",
-      "description": "Default",
       "primary": {
         "subtitle": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Label",
             "placeholder": "",
-            "allowTargetBlank": true,
             "single": "heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "title": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Title",
             "placeholder": "Main Heading",
-            "allowTargetBlank": true,
             "single": "heading2,heading3,heading4,heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "body": {
-          "type": "StructuredText",
           "config": {
-            "label": "Intro Content",
-            "placeholder": "Introduce the Collection",
             "allowTargetBlank": true,
-            "multi": "paragraph,heading5,heading6,strong,em,list-item,o-list-item"
-          }
+            "label": "Intro Content",
+            "multi": "paragraph,heading5,heading6,strong,em,list-item,o-list-item",
+            "placeholder": "Introduce the Collection"
+          },
+          "type": "StructuredText"
         },
         "position": {
-          "type": "Select",
           "config": {
+            "default_value": "Right",
             "label": "Content Position",
-            "placeholder": "",
             "options": [
               "Right",
               "Left"
             ],
-            "default_value": "Right"
-          }
+            "placeholder": ""
+          },
+          "type": "Select"
         },
         "color": {
-          "type": "Select",
           "config": {
+            "default_value": "None",
             "label": "Background Color",
-            "placeholder": "",
             "options": [
               "None",
               "Indigo 50",
@@ -73,137 +73,137 @@
               "Red",
               "White"
             ],
-            "default_value": "None"
-          }
+            "placeholder": ""
+          },
+          "type": "Select"
         },
         "items": {
-          "type": "Group",
           "config": {
-            "label": "Items",
-            "repeat": true,
             "fields": {
               "img": {
-                "type": "Image",
                 "config": {
-                  "label": "Image",
                   "constraint": {
-                    "width": 400,
-                    "height": 600
+                    "height": 600,
+                    "width": 400
                   },
+                  "label": "Image",
                   "thumbnails": [
                     {
+                      "height": 800,
                       "name": "lg",
-                      "width": 600,
-                      "height": 800
+                      "width": 600
                     },
                     {
+                      "height": 300,
                       "name": "sm",
-                      "width": 200,
-                      "height": 300
+                      "width": 200
                     },
                     {
+                      "height": 16,
                       "name": "blur",
-                      "width": 16,
-                      "height": 16
+                      "width": 16
                     }
                   ]
-                }
+                },
+                "type": "Image"
               },
               "subtitle": {
-                "type": "StructuredText",
                 "config": {
+                  "allowTargetBlank": false,
                   "label": "Label",
                   "placeholder": "",
-                  "allowTargetBlank": false,
                   "single": "heading6,heading5"
-                }
+                },
+                "type": "StructuredText"
               },
               "title": {
-                "type": "StructuredText",
                 "config": {
+                  "allowTargetBlank": true,
                   "label": "Title",
                   "placeholder": "",
-                  "allowTargetBlank": true,
                   "single": "heading2,heading3,heading4"
-                }
+                },
+                "type": "StructuredText"
               },
               "body": {
-                "type": "StructuredText",
                 "config": {
-                  "label": "Body",
-                  "placeholder": "",
                   "allowTargetBlank": true,
-                  "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,list-item,o-list-item"
-                }
+                  "label": "Body",
+                  "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,list-item,o-list-item",
+                  "placeholder": ""
+                },
+                "type": "StructuredText"
               },
               "link": {
-                "type": "Link",
                 "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
                   "label": "Link",
                   "placeholder": "",
-                  "select": null,
-                  "allowTargetBlank": true,
-                  "allowText": true
-                }
+                  "select": null
+                },
+                "type": "Link"
               }
-            }
-          }
+            },
+            "label": "Items",
+            "repeat": true
+          },
+          "type": "Group"
         }
       },
-      "items": {},
-      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format"
+      "version": "initial"
     },
     {
+      "description": "Default",
+      "docURL": "...",
       "id": "panels",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
       "name": "Panels",
-      "docURL": "...",
-      "version": "initial",
-      "description": "Default",
       "primary": {
         "subtitle": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Label",
             "placeholder": "",
-            "allowTargetBlank": true,
             "single": "heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "title": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Title",
             "placeholder": "Main Heading",
-            "allowTargetBlank": true,
             "single": "heading2,heading3,heading4,heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "body": {
-          "type": "StructuredText",
           "config": {
-            "label": "Intro Content",
-            "placeholder": "Introduce the Collection",
             "allowTargetBlank": true,
-            "multi": "paragraph,heading5,heading6,strong,em,list-item,o-list-item"
-          }
+            "label": "Intro Content",
+            "multi": "paragraph,heading5,heading6,strong,em,list-item,o-list-item",
+            "placeholder": "Introduce the Collection"
+          },
+          "type": "StructuredText"
         },
         "position": {
-          "type": "Select",
           "config": {
+            "default_value": "Right",
             "label": "Content Position",
-            "placeholder": "",
             "options": [
               "Right",
               "Left"
             ],
-            "default_value": "Right"
-          }
+            "placeholder": ""
+          },
+          "type": "Select"
         },
         "color": {
-          "type": "Select",
           "config": {
+            "default_value": "None",
             "label": "Background Color",
-            "placeholder": "",
             "options": [
               "None",
               "Indigo 50",
@@ -222,127 +222,127 @@
               "Red",
               "White"
             ],
-            "default_value": "None"
-          }
+            "placeholder": ""
+          },
+          "type": "Select"
         },
         "items": {
-          "type": "Group",
           "config": {
-            "label": "Items",
-            "repeat": true,
             "fields": {
               "img": {
-                "type": "Image",
                 "config": {
-                  "label": "Image",
                   "constraint": {
-                    "width": 1280,
-                    "height": 1312
+                    "height": 1312,
+                    "width": 1280
                   },
+                  "label": "Image",
                   "thumbnails": [
                     {
+                      "height": 16,
                       "name": "blur",
-                      "width": 16,
-                      "height": 16
+                      "width": 16
                     }
                   ]
-                }
+                },
+                "type": "Image"
               },
               "subtitle": {
-                "type": "StructuredText",
                 "config": {
+                  "allowTargetBlank": false,
                   "label": "Label",
                   "placeholder": "",
-                  "allowTargetBlank": false,
                   "single": "heading6,heading5"
-                }
+                },
+                "type": "StructuredText"
               },
               "title": {
-                "type": "StructuredText",
                 "config": {
+                  "allowTargetBlank": true,
                   "label": "Title",
                   "placeholder": "",
-                  "allowTargetBlank": true,
                   "single": "heading2,heading3,heading4"
-                }
+                },
+                "type": "StructuredText"
               },
               "body": {
-                "type": "StructuredText",
                 "config": {
-                  "label": "Body",
-                  "placeholder": "",
                   "allowTargetBlank": true,
-                  "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,list-item,o-list-item"
-                }
+                  "label": "Body",
+                  "multi": "paragraph,heading4,heading5,heading6,strong,em,hyperlink,list-item,o-list-item",
+                  "placeholder": ""
+                },
+                "type": "StructuredText"
               },
               "link": {
-                "type": "Link",
                 "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
                   "label": "Link",
                   "placeholder": "",
-                  "select": null,
-                  "allowTargetBlank": true,
-                  "allowText": true
-                }
+                  "select": null
+                },
+                "type": "Link"
               }
-            }
-          }
+            },
+            "label": "Items",
+            "repeat": true
+          },
+          "type": "Group"
         }
       },
-      "items": {},
-      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format"
+      "version": "initial"
     },
     {
-      "id": "stack",
-      "name": "Stack",
-      "docURL": "...",
-      "version": "initial",
       "description": "Default",
+      "docURL": "...",
+      "id": "stack",
+      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format",
+      "items": {},
+      "name": "Stack",
       "primary": {
         "subtitle": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Label",
             "placeholder": "",
-            "allowTargetBlank": true,
             "single": "heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "title": {
-          "type": "StructuredText",
           "config": {
+            "allowTargetBlank": true,
             "label": "Title",
             "placeholder": "Main Heading",
-            "allowTargetBlank": true,
             "single": "heading2,heading3,heading4,heading5,heading6"
-          }
+          },
+          "type": "StructuredText"
         },
         "body": {
-          "type": "StructuredText",
           "config": {
-            "label": "Intro Content",
-            "placeholder": "Introduce the Collection",
             "allowTargetBlank": true,
-            "multi": "paragraph,heading5,heading6,strong,em,list-item,o-list-item"
-          }
+            "label": "Intro Content",
+            "multi": "paragraph,heading5,heading6,strong,em,list-item,o-list-item",
+            "placeholder": "Introduce the Collection"
+          },
+          "type": "StructuredText"
         },
         "position": {
-          "type": "Select",
           "config": {
+            "default_value": "Right",
             "label": "Content Position",
-            "placeholder": "",
             "options": [
               "Right",
               "Left"
             ],
-            "default_value": "Right"
-          }
+            "placeholder": ""
+          },
+          "type": "Select"
         },
         "color": {
-          "type": "Select",
           "config": {
+            "default_value": "None",
             "label": "Background Color",
-            "placeholder": "",
             "options": [
               "None",
               "Indigo 50",
@@ -361,85 +361,85 @@
               "Red",
               "White"
             ],
-            "default_value": "None"
-          }
+            "placeholder": ""
+          },
+          "type": "Select"
         },
         "items": {
-          "type": "Group",
           "config": {
-            "label": "Items",
-            "repeat": true,
             "fields": {
               "img": {
-                "type": "Image",
                 "config": {
-                  "label": "Image",
                   "constraint": {
-                    "width": 400,
-                    "height": 600
+                    "height": 600,
+                    "width": 400
                   },
+                  "label": "Image",
                   "thumbnails": [
                     {
+                      "height": 800,
                       "name": "lg",
-                      "width": 600,
-                      "height": 800
+                      "width": 600
                     },
                     {
+                      "height": 300,
                       "name": "sm",
-                      "width": 200,
-                      "height": 300
+                      "width": 200
                     },
                     {
+                      "height": 16,
                       "name": "blur",
-                      "width": 16,
-                      "height": 16
+                      "width": 16
                     }
                   ]
-                }
+                },
+                "type": "Image"
               },
               "subtitle": {
-                "type": "StructuredText",
                 "config": {
+                  "allowTargetBlank": false,
                   "label": "Label",
                   "placeholder": "",
-                  "allowTargetBlank": false,
                   "single": "heading6"
-                }
+                },
+                "type": "StructuredText"
               },
               "title": {
-                "type": "StructuredText",
                 "config": {
+                  "allowTargetBlank": true,
                   "label": "Title",
                   "placeholder": "",
-                  "allowTargetBlank": true,
                   "single": "heading4,heading5,heading6"
-                }
+                },
+                "type": "StructuredText"
               },
               "body": {
-                "type": "StructuredText",
                 "config": {
-                  "label": "Body",
-                  "placeholder": "",
                   "allowTargetBlank": true,
-                  "multi": "paragraph,strong,em,list-item,o-list-item,heading6,heading5,hyperlink,heading4"
-                }
+                  "label": "Body",
+                  "multi": "paragraph,strong,em,list-item,o-list-item,heading6,heading5,hyperlink,heading4",
+                  "placeholder": ""
+                },
+                "type": "StructuredText"
               },
               "link": {
-                "type": "Link",
                 "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
                   "label": "Link",
                   "placeholder": "",
-                  "select": null,
-                  "allowTargetBlank": true,
-                  "allowText": true
-                }
+                  "select": null
+                },
+                "type": "Link"
               }
-            }
-          }
+            },
+            "label": "Items",
+            "repeat": true
+          },
+          "type": "Group"
         }
       },
-      "items": {},
-      "imageUrl": "https://images.prismic.io/slice-machine/621a5ec4-0387-4bc5-9860-2dd46cbc07cd_default_ss.png?auto=compress,format"
+      "version": "initial"
     }
   ]
 }

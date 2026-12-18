@@ -1,21 +1,16 @@
 {
-  "id": "page",
-  "label": "Page",
   "format": "page",
-  "repeatable": true,
-  "status": true,
+  "id": "page",
   "json": {
     "Page": {
       "uid": {
-        "type": "UID",
         "config": {
           "label": "UID",
           "placeholder": "URL"
-        }
+        },
+        "type": "UID"
       },
       "slices": {
-        "type": "Slices",
-        "fieldset": "Slice Zone",
         "config": {
           "choices": {
             "interactive": {
@@ -40,15 +35,17 @@
               "type": "SharedSlice"
             }
           }
-        }
+        },
+        "fieldset": "Slice Zone",
+        "type": "Slices"
       }
     },
     "Meta & SEO": {
       "meta_image": {
         "config": {
           "constraint": {
-            "width": 2400,
-            "height": 1260
+            "height": 1260,
+            "width": 2400
           },
           "label": "Meta Social Image",
           "thumbnails": []
@@ -56,33 +53,36 @@
         "type": "Image"
       },
       "meta_title": {
-        "type": "Text",
         "config": {
           "label": "Title",
           "placeholder": ""
-        }
+        },
+        "type": "Text"
       },
       "meta_description": {
-        "type": "Text",
         "config": {
           "label": "Description",
           "placeholder": ""
-        }
+        },
+        "type": "Text"
       },
       "meta_social_title": {
-        "type": "Text",
         "config": {
           "label": "Social Title",
           "placeholder": ""
-        }
+        },
+        "type": "Text"
       },
       "meta_social_description": {
-        "type": "Text",
         "config": {
           "label": "Social Description",
           "placeholder": ""
-        }
+        },
+        "type": "Text"
       }
     }
-  }
+  },
+  "label": "Page",
+  "repeatable": true,
+  "status": true
 }
