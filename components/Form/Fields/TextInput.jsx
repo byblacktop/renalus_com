@@ -15,7 +15,7 @@ const TextInput = ({
 	label,
 	placeholder,
 	textarea = false,
-	hideLabel = true,
+	hideLabel = false,
 	required = false,
 	validate = {},
 	className,

@@ -79,20 +79,21 @@
 
 /* Forms */
 @utility input {
-	@apply fs-2xs
+	@apply block
+		fs-2xs
 		leading-normal
-		bg-transparent
-		block
+		bg-white/60
+		focus:bg-white/80
+		rounded-lg
 		w-full
-		px-0
+		px-4
 		py-2
 
 		md:pt-3
-		border-0
-		border-b
-		border-slate/30
-		placeholder-slate/50
-		focus:border-slate
+		border
+		border-indigo/25
+		placeholder-indigo/70
+		focus:border-indigo/70
 
 		ring-0 
 		ring-transparent
@@ -102,10 +103,9 @@
 }
 
 @utility label {
-	@apply font-label
-		font-medium
-		tracking-wider
-		fs-3xs;
+	@apply font-heading
+		tracking-wide
+		fs-4xs;
 }
 
 @utility label__2xs {

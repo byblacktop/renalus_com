@@ -23,7 +23,7 @@ const EmailForm = ({
 	to,
 	fields,
 	cols = 2,
-	submitText = 'Send Message',
+	submitText = 'Send Resume',
 	loadingText = 'Sending',
 	className,
 }) => {
@@ -35,10 +35,15 @@ const EmailForm = ({
 		setSubmitting(true)
 
 		try {
-			// Send email
-			const results = await sendEmail({ from, to, ...values })
+			// Save to db
+			const { success, error, data } = await addRow(values)
 
-			if (!results.success) throw new Error(results.error)
+			if (error) throw new Error(error.message)
+
+			// Send email
+			const response = await sendEmail(values)
+
+			if (!response.success) throw new Error(response.error)
 
 			setSuccess(true)
 		} catch (e) {
@@ -64,11 +69,10 @@ const EmailForm = ({
 						className={cn(
 							'grid grid-cols-1',
 							cols === 2 && 'md:grid-cols-2',
-							gap['md'],
+							gap.sm,
 						)}
 					>
 						{fields?.filter(Boolean).map(({ stretch, ...field }) => {
-							console.log(kn(field), stretch)
 							return (
 								<Field
 									key={kn(field)}

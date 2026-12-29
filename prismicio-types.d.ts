@@ -3248,7 +3248,7 @@ export interface FormIntakeSliceIntakePrimaryFieldsItem {
 	 * - **API ID Path**: form_intake.intake.primary.fields[].type
 	 * - **Documentation**: https://prismic.io/docs/fields/select
 	 */
-	type: prismic.SelectField<"text" | "textarea" | "select" | "checkbox", "filled">;
+	type: prismic.SelectField<"text" | "textarea" | "select" | "checkbox" | "file", "filled">;
 	
 	/**
 	 * Label field in *FormIntake → Intake → Primary → Fields*

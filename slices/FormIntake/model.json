@@ -202,7 +202,8 @@
                     "text",
                     "textarea",
                     "select",
-                    "checkbox"
+                    "checkbox",
+                    "file"
                   ],
                   "placeholder": ""
                 },

@@ -21,8 +21,8 @@ const Intake = ({ items, fields, dataset, ...contentProps }) => {
 		<Section dataset={dataset}>
 			{/* Intro Content */}
 			<Container className='__sm'>
-				<div className={cn('grid sm:grid-cols-2', gap['2xl'])}>
-					<div className='max-w-lg mx-auto'>
+				<div className={cn('grid lg:grid-cols-12', gap.md)}>
+					<div className='max-w-lg lg:col-span-5'>
 						<Prose
 							layout={{ lead: 'reverse' }}
 							className={{
@@ -42,7 +42,7 @@ const Intake = ({ items, fields, dataset, ...contentProps }) => {
 					</div>
 
 					<EmailForm
-						className='bg-slate-50 p-8 md:p-12 h-full rounded-2xl'
+						className='bg-slate-50 p-8 md:p-12 h-full rounded-2xl lg:col-span-7'
 						data-theme='dark'
 						fields={fields}
 					/>

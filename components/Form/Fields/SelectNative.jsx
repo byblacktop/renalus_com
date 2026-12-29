@@ -10,7 +10,7 @@ const SelectNative = ({
 	heading,
 	required,
 	className,
-	hideLabel = true,
+	hideLabel = false,
 	options,
 }) => {
 	name = name ?? id

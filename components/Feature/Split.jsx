@@ -34,7 +34,10 @@ const FeatureSplit = ({
 							}}
 							className={{
 								thread: 'lg:max-w-lg xl:max-w-2xl pr',
-								subtitle: textColor(color, 800),
+								subtitle: cn(
+									'__label __brief __xs',
+									textColor(color, 800),
+								),
 							}}
 						/>
 					</div>

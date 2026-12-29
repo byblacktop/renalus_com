@@ -13,11 +13,7 @@ import { Flex, LoadingDots } from '@/components/UI'
 import { supabase } from '@/lib/supabase/client'
 import { cn } from '@/lib/utils'
 import { invalidHref } from '@/helpers/links'
-import {
-	cleanFileName,
-	shortFileName,
-	slugify,
-} from '@/helpers/strings'
+import { shortFileName, slugify } from '@/helpers/strings'
 
 const BUCKET = process.env.NEXT_PUBLIC_SUPABASE_BUCKET
 
@@ -33,10 +29,9 @@ const FileUpload = ({
 	name: defaultName,
 	label,
 	helper,
-	folder = 'uploads',
+	placeholder,
+	folder = 'resumes',
 	suffix = '',
-	className,
-	// ctx = true,
 }) => {
 	const name = defaultName ?? defaultId
 	const id = defaultId ?? defaultName
@@ -130,14 +125,24 @@ const FileUpload = ({
 	}, [docURL])
 
 	return (
-		<fieldset key={`${name}__upload`} className='py-2'>
+		<fieldset
+			key={`${name}__upload`}
+			className='py-4 md:py-8 mt-2 md:mt-6 border-t border-indigo/20'
+		>
 			<Flex className='max-md:flex-wrap' gap='md'>
-				<label
-					htmlFor={id}
-					className='h5 font-heading max-md:w-full md:flex-1'
+				<Flex
+					layout='stack'
+					gap='3xs'
+					items='start'
+					className='max-md:w-full md:flex-1'
 				>
-					{label}
-				</label>
+					<label htmlFor={id} className='h4 __2xs font-heading'>
+						{label}
+					</label>
+					{placeholder && (
+						<p className='__xs italic text-indigo'>{placeholder}</p>
+					)}
+				</Flex>
 
 				<div className='max-md:w-full md:flex-3'>
 					<FileDrop

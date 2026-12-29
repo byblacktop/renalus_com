@@ -33,7 +33,7 @@ const SelectInput = ({
 	options,
 	required,
 	className,
-	hideLabel = true,
+	hideLabel = false,
 }) => {
 	label = label || toTitleCase(name)
 	placeholder = placeholder || label
