@@ -68,7 +68,7 @@ const EmailForm = ({
 						)}
 					>
 						{fields?.filter(Boolean).map(({ stretch, ...field }) => {
-							console.log(kn(field))
+							console.log(kn(field), stretch)
 							return (
 								<Field
 									key={kn(field)}
@@ -81,7 +81,6 @@ const EmailForm = ({
 													field.type,
 												)),
 									})}
-									// {...field}
 								/>
 							)
 						})}
@@ -93,7 +92,7 @@ const EmailForm = ({
 							text={submitText}
 							loading={submitting}
 							loadingText={loadingText}
-							// linkArrow
+							arrow={{ default: true }}
 						/>
 					</div>
 				</div>

@@ -26,6 +26,7 @@ import {
 import { cn } from '@/lib/utils'
 
 const SelectInput = ({
+	id,
 	name,
 	label,
 	placeholder = 'Choose One',
@@ -33,7 +34,6 @@ const SelectInput = ({
 	required,
 	className,
 	hideLabel = true,
-	body,
 }) => {
 	label = label || toTitleCase(name)
 	placeholder = placeholder || label
@@ -69,62 +69,63 @@ const SelectInput = ({
 	if (invalidArrData(options)) return
 
 	return (
-		<div className={cn('relative field z-10', className)}>
-			<Listbox value={selected} onChange={setSelected}>
-				{/* Hidden input to hold form value */}
-				<input
-					type='hidden'
-					id={name}
-					{...register(name, {
-						validate: {
-							selectedValue: v => !placeholder || placeholder !== v,
-						},
-					})}
-				/>
+		<Listbox
+			as='div'
+			value={selected}
+			onChange={setSelected}
+			className={cn('relative field data-open:z-10', className)}
+		>
+			{/* Hidden input to hold form value */}
+			<input
+				type='hidden'
+				id={id || name}
+				{...register(name, {
+					validate: {
+						selectedValue: v => !placeholder || placeholder !== v,
+					},
+				})}
+			/>
 
-				{/* Label */}
-				<Label
-					name={name}
-					label={label}
+			{/* Label */}
+			<Label
+				id={id || name}
+				label={label}
+				required={required}
+				className={hideLabel && 'sr-only'}
+			/>
+
+			<ListboxButton
+				className={cn('block w-full', errors[name] && 'error')}
+			>
+				<Selected
+					selected={selected}
+					placeholder={placeholder}
 					required={required}
-					className={hideLabel && 'sr-only'}
 				/>
-
-				<ListboxButton
-					className={cn('block w-full', errors[name] && 'error')}
+			</ListboxButton>
+			<Transition
+				as={Fragment}
+				leave='transition ease-in duration-100'
+				leaveFrom='opacity-100'
+				leaveTo='opacity-0'
+			>
+				<ListboxOptions
+					data-lenis-prevent
+					className={cn(
+						'absolute left-0',
+						'w-max max-h-60',
+						'h6 bg-white rounded-lg overflow-y-auto',
+						'shadow-lg shadow-slate/20',
+						'focus:outline-none focus-visible:outline-none focus-within:outline-none',
+					)}
 				>
-					<Selected
-						selected={selected}
-						placeholder={placeholder}
-						required={required}
-					/>
-				</ListboxButton>
-				<Transition
-					as={Fragment}
-					leave='transition ease-in duration-100'
-					leaveFrom='opacity-100'
-					leaveTo='opacity-0'
-				>
-					<ListboxOptions
-						data-lenis-prevent
-						className={cn(
-							'absolute left-0 max-h-60',
-							'h6 bg-white rounded-lg overflow-y-auto',
-							'shadow-lg shadow-slate/20',
-							'focus:outline-none focus-visible:outline-none focus-within:outline-none',
-						)}
-					>
-						{options.map((option, i) => (
-							<OptionItem key={option} option={option} />
-						))}
-					</ListboxOptions>
-				</Transition>
-				<FieldError status={errors[name]} />
-			</Listbox>
-
-			{/* Helper Text */}
-			<Body body={body} className='__xs' />
-		</div>
+					{options.map((option, i) => (
+						<OptionItem key={option} option={option} />
+					))}
+				</ListboxOptions>
+			</Transition>
+			<FieldError status={errors[name]} />
+		</Listbox>
 	)
 }
 

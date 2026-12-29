@@ -29,8 +29,6 @@ const TextInput = ({
 		formState: { errors },
 	} = useFormContext()
 
-	console.log({ props })
-
 	return (
 		<div
 			className={cn(

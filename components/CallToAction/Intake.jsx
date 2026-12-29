@@ -42,8 +42,7 @@ const Intake = ({ items, fields, dataset, ...contentProps }) => {
 					</div>
 
 					<EmailForm
-						// cols={2}
-						className='bg-slate-50 p-8 md:p-12 h-full rounded-2xl overflow-hidden'
+						className='bg-slate-50 p-8 md:p-12 h-full rounded-2xl'
 						data-theme='dark'
 						fields={fields}
 					/>
