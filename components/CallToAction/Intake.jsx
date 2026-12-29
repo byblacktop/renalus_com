@@ -25,7 +25,13 @@ const Intake = ({
 	...contentProps
 }) => {
 	return (
-		<Section dataset={dataset}>
+		<Section
+			dataset={dataset}
+			className={cn(
+				'bg-bg -mt-4 sm:-mt-6 md:-mt-8',
+				'rounded-t-2xl sm:rounded-t-3xl md:rounded-t-4xl',
+			)}
+		>
 			{/* Intro Content */}
 			<Container className='__sm'>
 				<div className={cn('grid lg:grid-cols-12', gap.md)}>

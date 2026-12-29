@@ -84,7 +84,9 @@ article {
 }
 
 main {
-	@apply rounded-b-4xl
+	@apply rounded-b-2xl
+		sm:rounded-b-3xl
+		md:rounded-b-4xl
 		overflow-clip;
 }
 
@@ -103,7 +105,9 @@ main {
 
 .__banner ~ main {
 	@apply -mt-8
-		rounded-t-4xl
+		rounded-t-2xl
+		sm:rounded-t-3xl
+		md:rounded-t-4xl
 		overflow-clip;
 }
 
