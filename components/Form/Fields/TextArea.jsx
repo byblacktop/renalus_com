@@ -1,5 +1,5 @@
 import { TextInput } from './TextInput'
 
-const TextArea = props => <TextInput textarea {...props} />
+const TextArea = props => <TextInput textarea rows={6} {...props} />
 
 export { TextArea }

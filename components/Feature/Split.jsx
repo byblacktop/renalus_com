@@ -9,6 +9,7 @@ const FeatureSplit = ({
 	color,
 	img,
 	position,
+	close,
 	dataset,
 	...contentProps
 }) => {
@@ -17,7 +18,13 @@ const FeatureSplit = ({
 			className={cn('pl-8 md:pl-16 xl:pl-24 z-2', bgColor(color))}
 			dataset={dataset}
 		>
-			<div className='__bg'>
+			<div
+				className={cn(
+					'__bg',
+					close &&
+						'rounded-bl-4xl md:rounded-bl-6xl xl:rounded-bl-7xl',
+				)}
+			>
 				<Container layout='grid' cols={2} className='__xs' gap='lg'>
 					<div
 						className={cn(
@@ -50,7 +57,12 @@ const FeatureSplit = ({
 								'max-md:order-1 overflow-hidden',
 								'md:aspect-w-7 md:aspect-h-8',
 							),
-							img: 'rounded-2xl xl:rounded-2xl',
+							// img: 'rounded-2xl xl:rounded-2xl',
+							img: cn(
+								'rounded-xl md:rounded-xl xl:rounded-2xl', // Round sides
+								close &&
+									'rounded-bl-3xl md:rounded-bl-4xl xl:rounded-bl-5xl', // Flat side
+							),
 						}}
 					/>
 				</Container>

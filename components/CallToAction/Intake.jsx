@@ -1,9 +1,9 @@
 import { Button } from '@/components/UI/Button'
 import { Flex } from '@/components/UI/Flex'
 import { Container, Section } from '@/components/Compose'
-import { Prose } from '@/components/Content'
+import { Prose, Thread } from '@/components/Content'
 import { EmailForm } from '@/components/Form'
-import { contact } from '@/lib/forms'
+import { isCta, validLink } from '@/lib/helpers/links'
 import { gap } from '@/lib/tw'
 import { cn, kn } from '@/lib/utils'
 
@@ -23,11 +23,15 @@ const Intake = ({ items, fields, dataset, ...contentProps }) => {
 			<Container className='__sm'>
 				<div className={cn('grid lg:grid-cols-12', gap.md)}>
 					<div className='max-w-lg lg:col-span-5'>
-						<Prose
+						<Thread
 							layout={{ lead: 'reverse' }}
 							className={{
 								title: '__sm h2',
 								subtitle: '__label __brief __xs text-blue-800',
+							}}
+							linkProps={{
+								color: ['highlight', 'primary'],
+								arrow: { default: true },
 							}}
 							{...contentProps}
 						/>
@@ -55,20 +59,18 @@ const Intake = ({ items, fields, dataset, ...contentProps }) => {
 const ContactInfo = ({ links, title, arrow }) => {
 	return (
 		<Flex layout='stack' gap='3xs'>
-			<h6 className='__xs  text-slate'>{title}</h6>
+			<h6 className='__label __xs text-slate/70'>{title}</h6>
 
-			{links?.map((link, i) => (
+			{links?.map(link => (
 				<div key={kn(link)}>
-					{link.url ? (
+					{validLink(link) ? (
 						<Button
 							link={link}
 							variant='stroke'
-							arrow={arrow}
-							className='pl-0'
-							color='primary'
+							arrow={isCta(link) ? undefined : { default: true }}
 						/>
 					) : (
-						<span className='btn btn-stroke btn-white'>
+						<span className='btn btn-stroke btn-primary'>
 							{link.text}
 						</span>
 					)}

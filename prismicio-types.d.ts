@@ -2481,6 +2481,16 @@ export interface ContentSliceFeaturePrimary {
 	body: prismic.RichTextField;
 	
 	/**
+	 * Links field in *Content → Feature → Primary*
+	 *
+	 * - **Field Type**: Link
+	 * - **Placeholder**: *None*
+	 * - **API ID Path**: content.feature.primary.links
+	 * - **Documentation**: https://prismic.io/docs/fields/link
+	 */
+	links: prismic.Repeatable<prismic.LinkField<string, string, unknown, prismic.FieldState, never>>;
+	
+	/**
 	 * Content Position field in *Content → Feature → Primary*
 	 *
 	 * - **Field Type**: Select
@@ -2503,14 +2513,15 @@ export interface ContentSliceFeaturePrimary {
 	color: prismic.SelectField<"None" | "Indigo 50" | "Indigo 100" | "Indigo 200" | "Indigo 700" | "Indigo 800" | "Indigo 900" | "Slate 50" | "Slate 100" | "Slate 200" | "Zinc 100" | "Zinc 200" | "Blue" | "Green" | "Red" | "White", "filled">;
 	
 	/**
-	 * Links field in *Content → Feature → Primary*
+	 * Close Accent field in *Content → Feature → Primary*
 	 *
-	 * - **Field Type**: Link
+	 * - **Field Type**: Boolean
 	 * - **Placeholder**: *None*
-	 * - **API ID Path**: content.feature.primary.links
-	 * - **Documentation**: https://prismic.io/docs/fields/link
+	 * - **Default Value**: false
+	 * - **API ID Path**: content.feature.primary.close
+	 * - **Documentation**: https://prismic.io/docs/fields/boolean
 	 */
-	links: prismic.Repeatable<prismic.LinkField<string, string, unknown, prismic.FieldState, never>>;
+	close: prismic.BooleanField;
 }
 
 /**

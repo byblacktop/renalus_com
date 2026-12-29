@@ -55,7 +55,7 @@
 
 	/* Notice */
 	&[class*='-notice'] {
-		--v-color: var(--color-blue-400);
+		--v-color: var(--color-blue-300);
 		--v-contrast: var(--color-indigo-900);
 		--v-hover: var(--color-blue-300);
 	}
@@ -94,9 +94,9 @@
 
 	/* Dark */
 	&[class*='-dark'] {
-		--v-color: var(--color-indigo-700);
-		--v-contrast: var(--color-indigo-100);
-		--v-hover: var(--color-indigo-800);
+		--v-color: var(--color-indigo-800);
+		--v-contrast: var(--color-indigo-50);
+		--v-hover: var(--color-indigo-900);
 	}
 
 	/* White */

@@ -353,6 +353,17 @@
           },
           "type": "StructuredText"
         },
+        "links": {
+          "config": {
+            "allowTargetBlank": true,
+            "allowText": true,
+            "label": "Links",
+            "placeholder": "",
+            "repeat": true,
+            "select": null
+          },
+          "type": "Link"
+        },
         "position": {
           "config": {
             "default_value": "Right",
@@ -391,16 +402,14 @@
           },
           "type": "Select"
         },
-        "links": {
+        "close": {
           "config": {
-            "allowTargetBlank": true,
-            "allowText": true,
-            "label": "Links",
-            "placeholder": "",
-            "repeat": true,
-            "select": null
+            "default_value": false,
+            "label": "Close Accent",
+            "placeholder_false": "No",
+            "placeholder_true": "Yes"
           },
-          "type": "Link"
+          "type": "Boolean"
         }
       },
       "version": "initial"

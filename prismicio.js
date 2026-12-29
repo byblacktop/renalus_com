@@ -1,13 +1,13 @@
 import { createClient as baseCreateClient } from '@prismicio/client'
 import { enableAutoPreviews } from '@prismicio/next'
 
-import config from './prismic.config.json'
+import repo from './prismic.config.json'
 
 /**
  * The project's Prismic repository name.
  */
 export const repositoryName =
-	process.env.NEXT_PUBLIC_PRISMIC_ENVIRONMENT || config.repositoryName
+	process.env.NEXT_PUBLIC_PRISMIC_ENVIRONMENT || repo.repositoryName
 
 /**
  * Creates a Prismic client for the project's repository. The client is used to
@@ -22,7 +22,7 @@ const fetchOptions =
 
 export const createClient = (config = {}) => {
 	const client = baseCreateClient(repositoryName, {
-		routes: config.routes,
+		routes: repo.routes,
 		fetchOptions,
 		...config,
 	})

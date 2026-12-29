@@ -92,11 +92,16 @@ const EmailForm = ({
 
 					<div className='text-right'>
 						<Submit
-							color='highlight'
+							color='dark'
+							cta={true}
 							text={submitText}
 							loading={submitting}
 							loadingText={loadingText}
-							arrow={{ default: true }}
+							arrow={{
+								default: true,
+								loop: true,
+								className: 'bg-red',
+							}}
 						/>
 					</div>
 				</div>

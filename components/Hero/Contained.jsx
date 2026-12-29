@@ -4,7 +4,8 @@ import { Container, Section } from '@/components/Compose'
 import { Prose, Title } from '@/components/Content'
 import { CoverImage } from '@/components/Media'
 import { Flex } from '@/components/UI'
-import { contrastUtil, getTheme } from '@/lib/helpers'
+import { contrastUtil, getTheme } from '@/lib/helpers/colors'
+import { isExternal } from '@/lib/helpers/links'
 import { cn } from '@/lib/utils'
 
 const variants = cva('', {
@@ -18,6 +19,38 @@ const variants = cva('', {
 		},
 	},
 })
+
+const getLinkProps = (links, bg) => {
+	const color = links.map(link =>
+		link.text === 'Learn More'
+			? contrastUtil(bg)
+			: isExternal(link)
+				? 'highlight'
+				: 'primary',
+	)
+
+	const variant = links.map(link =>
+		link.text === 'Learn More'
+			? 'stroke'
+			: isExternal(link)
+				? 'solid'
+				: 'outline',
+	)
+
+	const arrow = links.map(link =>
+		link.text === 'Learn More'
+			? { direction: 'downRight' }
+			: isExternal(link)
+				? { direction: 'upRight' }
+				: undefined,
+	)
+
+	return {
+		variant,
+		color,
+		arrow,
+	}
+}
 
 const HeroContained = ({
 	subtitle,
@@ -70,15 +103,16 @@ const HeroContained = ({
 							body: 'max-w-lg',
 							links: 'mt-4 lg:mt-6',
 						}}
-						linkProps={{
-							variant: 'outline',
-							color: [contrastUtil(color)],
-							arrow: [
-								{
-									direction: 'downRight',
-								},
-							],
-						}}
+						linkProps={getLinkProps(contentProps.links, color)}
+						// linkProps={{
+						// 	variant: 'outline',
+						// 	color: [contrastUtil(color)],
+						// 	arrow: [
+						// 		{
+						// 			direction: 'downRight',
+						// 		},
+						// 	],
+						// }}
 					/>
 
 					{/* Empty div to control spacing */}
