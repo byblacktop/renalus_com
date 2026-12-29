@@ -67,4 +67,4 @@ const FormMessage = ({ message, cta, type = 'success', close }) => {
 	)
 }
 
-export default FormMessage
+export { FormMessage }

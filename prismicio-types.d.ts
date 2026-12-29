@@ -3292,6 +3292,17 @@ export interface FormIntakeSliceIntakePrimaryFieldsItem {
 	required: prismic.BooleanField;
 	
 	/**
+	 * Stretch Field field in *FormIntake → Intake → Primary → Fields*
+	 *
+	 * - **Field Type**: Boolean
+	 * - **Placeholder**: *None*
+	 * - **Default Value**: true
+	 * - **API ID Path**: form_intake.intake.primary.fields[].stretch
+	 * - **Documentation**: https://prismic.io/docs/fields/boolean
+	 */
+	stretch: prismic.BooleanField;
+	
+	/**
 	 * Unique ID (Optional) field in *FormIntake → Intake → Primary → Fields*
 	 *
 	 * - **Field Type**: Text

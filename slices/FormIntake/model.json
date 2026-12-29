@@ -238,6 +238,15 @@
                 },
                 "type": "Boolean"
               },
+              "stretch": {
+                "config": {
+                  "default_value": true,
+                  "label": "Stretch Field",
+                  "placeholder_false": "False",
+                  "placeholder_true": "True"
+                },
+                "type": "Boolean"
+              },
               "uid": {
                 "config": {
                   "label": "Unique ID (Optional)",

@@ -16,20 +16,23 @@ const arrows = {
 	},
 }
 
-const Intake = ({ items, ...contentProps }) => {
+const Intake = ({ items, fields, dataset, ...contentProps }) => {
 	return (
-		<Section>
+		<Section dataset={dataset}>
 			{/* Intro Content */}
 			<Container className='__sm'>
 				<div className={cn('grid sm:grid-cols-2', gap['2xl'])}>
 					<div className='max-w-lg mx-auto'>
 						<Prose
 							layout={{ lead: 'reverse' }}
-							className={{ title: '__sm h2' }}
+							className={{
+								title: '__sm h2',
+								subtitle: '__label __brief __xs text-blue-800',
+							}}
 							{...contentProps}
 						/>
 						{/* Separator */}
-						<div className='col-span-12 h-px border-b border-500/20 mb-8 md:mb-10 pb-8 md:pb-10' />
+						<div className='h-px border-b border-slate-500/20 mb-8 md:mb-10 pb-8 md:pb-10' />
 
 						<div className={cn('grid', gap.prose)}>
 							{items?.map(item => (
@@ -39,11 +42,10 @@ const Intake = ({ items, ...contentProps }) => {
 					</div>
 
 					<EmailForm
-						cols={1}
+						// cols={2}
 						className='bg-slate-50 p-8 md:p-12 h-full rounded-2xl overflow-hidden'
 						data-theme='dark'
-						// recipients={recipients}
-						{...contact}
+						fields={fields}
 					/>
 				</div>
 			</Container>

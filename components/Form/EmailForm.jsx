@@ -3,14 +3,13 @@
 import { useState } from 'react'
 import { Transition } from '@headlessui/react'
 
-import { Shell } from '@/components/Compose'
-import { slugify } from '@/lib/helpers'
+import { Field } from '@/components/Form'
 import { gap } from '@/lib/tw'
 import { cn, kn } from '@/lib/utils'
 import { sendEmail } from '@/actions/mail'
+import { FormMessage } from './/Message'
 import { Checkbox, SelectInput, Submit, TextInput } from './Fields'
-import Form from './Form'
-import FormMessage from './Message'
+import { Form } from './Form'
 
 const fieldVariants = {
 	text: TextInput,
@@ -69,12 +68,11 @@ const EmailForm = ({
 						)}
 					>
 						{fields?.filter(Boolean).map(({ stretch, ...field }) => {
+							console.log(kn(field))
 							return (
-								<Shell
+								<Field
 									key={kn(field)}
-									as={fieldVariants[field.type] || TextInput}
-									name={slugify(field.label)}
-									hideLabel={false}
+									field={field}
 									className={cn({
 										'sm:col-span-2':
 											cols === 2 &&
@@ -83,7 +81,7 @@ const EmailForm = ({
 													field.type,
 												)),
 									})}
-									{...field}
+									// {...field}
 								/>
 							)
 						})}
@@ -104,4 +102,4 @@ const EmailForm = ({
 	)
 }
 
-export default EmailForm
+export { EmailForm }

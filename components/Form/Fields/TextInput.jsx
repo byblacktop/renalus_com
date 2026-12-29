@@ -10,14 +10,15 @@ import { slugify, toTitleCase } from '@/lib/helpers'
 import { cn } from '@/lib/utils'
 
 const TextInput = ({
+	id,
 	name,
 	label,
-	body,
 	placeholder,
-	required,
-	validate,
-	className,
+	textarea = false,
 	hideLabel = true,
+	required = false,
+	validate = {},
+	className,
 	...props
 }) => {
 	label = label || toTitleCase(name)
@@ -27,6 +28,8 @@ const TextInput = ({
 		register,
 		formState: { errors },
 	} = useFormContext()
+
+	console.log({ props })
 
 	return (
 		<div
@@ -39,7 +42,7 @@ const TextInput = ({
 		>
 			{/* Label */}
 			<Label
-				name={name}
+				id={id || name}
 				label={label}
 				required={required}
 				className={hideLabel && 'sr-only'}
@@ -47,7 +50,7 @@ const TextInput = ({
 
 			{/* Input */}
 			<Shell
-				id={name}
+				id={id || name}
 				as={props.type === 'textarea' ? 'textarea' : 'input'}
 				{...props}
 				placeholder={placeholder ?? label}
@@ -61,9 +64,6 @@ const TextInput = ({
 					<FieldError status={message ?? 'Required Field'} />
 				)}
 			/>
-
-			{/* Helper Text */}
-			<Body body={body} className='__xs' />
 		</div>
 	)
 }

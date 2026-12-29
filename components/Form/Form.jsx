@@ -32,4 +32,4 @@ const Form = ({ children, handleSubmit, settings, className }) => {
 		</FormProvider>
 	)
 }
-export default Form
+export { Form }
