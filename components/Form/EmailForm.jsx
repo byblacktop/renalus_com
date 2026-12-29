@@ -6,6 +6,7 @@ import { Transition } from '@headlessui/react'
 import { Field } from '@/components/Form'
 import { gap } from '@/lib/tw'
 import { cn, kn } from '@/lib/utils'
+import { addRow } from '@/actions/db'
 import { sendEmail } from '@/actions/mail'
 import { FormMessage } from './/Message'
 import { Checkbox, SelectInput, Submit, TextInput } from './Fields'
@@ -19,8 +20,8 @@ const fieldVariants = {
 }
 
 const EmailForm = ({
-	from,
 	to,
+	from,
 	fields,
 	cols = 2,
 	submitText = 'Send Resume',
@@ -41,7 +42,7 @@ const EmailForm = ({
 			if (error) throw new Error(error.message)
 
 			// Send email
-			const response = await sendEmail(values)
+			const response = await sendEmail({ to, from, ...values })
 
 			if (!response.success) throw new Error(response.error)
 

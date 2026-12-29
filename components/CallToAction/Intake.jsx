@@ -3,6 +3,7 @@ import { Flex } from '@/components/UI/Flex'
 import { Container, Section } from '@/components/Compose'
 import { Prose, Thread } from '@/components/Content'
 import { EmailForm } from '@/components/Form'
+import { FORM_EMAILS } from '@/lib/forms'
 import { isCta, validLink } from '@/lib/helpers/links'
 import { gap } from '@/lib/tw'
 import { cn, kn } from '@/lib/utils'
@@ -16,7 +17,13 @@ const arrows = {
 	},
 }
 
-const Intake = ({ items, fields, dataset, ...contentProps }) => {
+const Intake = ({
+	items,
+	fields,
+	recipients,
+	dataset,
+	...contentProps
+}) => {
 	return (
 		<Section dataset={dataset}>
 			{/* Intro Content */}
@@ -49,6 +56,7 @@ const Intake = ({ items, fields, dataset, ...contentProps }) => {
 						className='bg-slate-50 p-8 md:p-12 h-full rounded-2xl lg:col-span-7'
 						data-theme='dark'
 						fields={fields}
+						{...FORM_EMAILS}
 					/>
 				</div>
 			</Container>

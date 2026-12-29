@@ -160,7 +160,7 @@ const FileUpload = ({
 									'bg-indigo-100/50 border-indigo-700': inFrame,
 									'border-indigo-600 border-dashed text-indigo':
 										!docURL,
-									'bg-success-100/30 border border-success-700/50 text-success':
+									'bg-green-200/30 border border-green-800/50 text-green-800':
 										docURL,
 								},
 							)}
@@ -183,7 +183,7 @@ const FileUpload = ({
 								<div>
 									<label
 										htmlFor={`${name}__file`}
-										className='label flex justify-center space-x-1 text-sm'
+										className='__xs h5 flex justify-center space-x-1'
 									>
 										{!loading && !docURL && (
 											<span className='border-b-2 border-indigo-300 cursor-pointer'>
@@ -191,7 +191,9 @@ const FileUpload = ({
 											</span>
 										)}
 
-										{!docURL && <span>{UPLOAD_MESSAGE[step]}</span>}
+										{(!docURL || loading) && (
+											<span>{UPLOAD_MESSAGE[step]}</span>
+										)}
 									</label>
 								</div>
 
@@ -237,7 +239,7 @@ const FileUpload = ({
 const Loading = ({ progress, message }) => (
 	<div className='flex items-center justify-center gap mx-auto text-center'>
 		{/* <div>{progress}%</div> */}
-		<LoadingDots color='indigo' />
+		<LoadingDots color='dark' />
 	</div>
 )
 
