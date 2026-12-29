@@ -5,7 +5,7 @@ import { Prose, Title } from '@/components/Content'
 import { CoverImage } from '@/components/Media'
 import { Flex } from '@/components/UI'
 import { contrastUtil, getTheme } from '@/lib/helpers/colors'
-import { isExternal } from '@/lib/helpers/links'
+import { isAnchorLink, isExternal } from '@/lib/helpers/links'
 import { cn } from '@/lib/utils'
 
 const variants = cva('', {
@@ -22,7 +22,7 @@ const variants = cva('', {
 
 const getLinkProps = (links, bg) => {
 	const color = links.map(link =>
-		link.text === 'Learn More'
+		link.text === 'Learn More' || isAnchorLink(link.url)
 			? contrastUtil(bg)
 			: isExternal(link)
 				? 'highlight'
@@ -30,7 +30,7 @@ const getLinkProps = (links, bg) => {
 	)
 
 	const variant = links.map(link =>
-		link.text === 'Learn More'
+		link.text === 'Learn More' || isAnchorLink(link.url)
 			? 'stroke'
 			: isExternal(link)
 				? 'solid'
@@ -38,7 +38,7 @@ const getLinkProps = (links, bg) => {
 	)
 
 	const arrow = links.map(link =>
-		link.text === 'Learn More'
+		link.text === 'Learn More' || isAnchorLink(link.url)
 			? { direction: 'downRight' }
 			: isExternal(link)
 				? { direction: 'upRight' }
