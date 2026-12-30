@@ -104,15 +104,6 @@ const HeroContained = ({
 							links: 'mt-4 lg:mt-6',
 						}}
 						linkProps={getLinkProps(contentProps.links, color)}
-						// linkProps={{
-						// 	variant: 'outline',
-						// 	color: [contrastUtil(color)],
-						// 	arrow: [
-						// 		{
-						// 			direction: 'downRight',
-						// 		},
-						// 	],
-						// }}
 					/>
 
 					{/* Empty div to control spacing */}

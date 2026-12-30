@@ -25,13 +25,7 @@ const Intake = ({
 	...contentProps
 }) => {
 	return (
-		<Section
-			dataset={dataset}
-			className={cn(
-				'bg-bg -mt-4 sm:-mt-6 md:-mt-8',
-				'rounded-t-2xl sm:rounded-t-3xl md:rounded-t-4xl',
-			)}
-		>
+		<Section dataset={dataset} className={cn('bg-indigo-900 z-2')}>
 			{/* Intro Content */}
 			<Container className='__sm'>
 				<div className={cn('grid lg:grid-cols-12', gap.md)}>
@@ -43,8 +37,12 @@ const Intake = ({
 								subtitle: '__label __brief __xs text-blue-800',
 							}}
 							linkProps={{
-								color: ['highlight', 'primary'],
-								arrow: { default: true },
+								color: ['highlight', 'dark'],
+								variant: ['solid', 'stroke'],
+								arrow: [
+									{ default: true },
+									{ direction: 'downRight' },
+								],
 							}}
 							{...contentProps}
 						/>
@@ -66,6 +64,13 @@ const Intake = ({
 					/>
 				</div>
 			</Container>
+
+			<div
+				className={cn(
+					'absolute inset-0 bg-bg',
+					'rounded-2xl sm:rounded-3xl md:rounded-4xl',
+				)}
+			/>
 		</Section>
 	)
 }
