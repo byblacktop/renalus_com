@@ -21,7 +21,7 @@ import { cn, kn } from '@/lib/utils'
 // import Mark from '@public/logo/mark.svg'
 
 const img =
-	'https://images.prismic.io/renalus/aDiq_CdWJ-7kSs2-_istockphoto-1445429243-1024x1024.jpg?auto=format,compress'
+	'https://images.prismic.io/renalus/aEPnNbh8WN-LV0gi_shutterstock_2208430411.jpg?auto=format,compress'
 
 const NavOverlay = ({ offset }) => {
 	// Path
@@ -69,9 +69,10 @@ const NavOverlay = ({ offset }) => {
 									<Button
 										key={kn(item)}
 										variant='flat'
+										color='dark'
 										link={item}
 										size='lg'
-										className='block py-1.5'
+										className='block py-1'
 									/>
 								))}
 							</nav>
@@ -82,7 +83,7 @@ const NavOverlay = ({ offset }) => {
 							>
 								<div className='relative z-10'>
 									<h3 className='text-white'>
-										Start your Clear Vision Journey
+										Experience Personalized Kidney Care
 									</h3>
 									<div className='aspect-w-16 aspect-h-6' />
 									<Button
@@ -102,7 +103,7 @@ const NavOverlay = ({ offset }) => {
 									// className='grayscale-100 mix-blend-multiply'
 									className={{
 										figure: cn(
-											'@container z-1 bg-slate-400',
+											'@container z-1 bg-indigo-500',
 											'rounded-tl-6xl',
 										),
 										img: cn(
